@@ -38,7 +38,7 @@ I'm a high school student who builds small tools on real public data. Each one a
 - [Orphan Wave](https://github.com/Vedu-2011/orphan-wave-app) traces old tsunamis back to where they started from tide gauge times. [Try it](https://orphan-wave.vercel.app)
 - [Missing Years](https://github.com/Vedu-2011/missing-years-research) shows which museum artworks have years in 1933 to 1945 with no owner on record. A gap is not proof of wrongdoing. [Try it](https://missing-years.vercel.app)
 - [Bad Seed](https://github.com/Vedu-2011/bad-seed) warns you when a plant you are about to buy is listed noxious or invasive in California. [Try it](https://bad-seed.vercel.app)
-- [Pile to Peak](https://github.com/Vedu-2011/pile-to-peak-app) picks a roof truss shape that a pile of old 2x4s can build with no new wood. [Try it](https://pile-to-peak.vercel.app)
+- [Pile to Peak](https://github.com/Vedu-2011/pile-to-peak-app) picks the roof truss shape that needs the least new wood from a pile of old 2x4s. [Try it](https://pile-to-peak.vercel.app)
 
 ## How I build
 
