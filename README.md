@@ -52,4 +52,4 @@ Next.js, TypeScript, React, Tailwind CSS, Python, scikit-learn, DuckDB, Playwrig
 
 ## More
 
-All my hackathon projects are on [Devpost](https://devpost.com/vmellamputi3).
+My site is [vedhanth.xyz](https://vedhanth.xyz), and all my hackathon projects are on [Devpost](https://devpost.com/vmellamputi3).
