@@ -4,6 +4,7 @@ I'm a high school student who builds small tools on real public data. Each one a
 
 ## Awards
 
+- **UrbanForge**, Sustainability & Urban Impact Award, for [Dry Way Home](https://github.com/Vedu-2011/dry-way-home-app)
 - **Ryze Hacks 2026**, Junior 2nd Place (ages 13-15), for [Fair Notice](https://github.com/Vedu-2011/fair-notice)
 - **BUILD 4 ALL**, Best Education & Social Impact, for [Owed](https://github.com/Vedu-2011/owed)
 - **IceHacks**, Best AI Hack, for [Second Look](https://github.com/Vedu-2011/second-look)
